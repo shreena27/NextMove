@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T02:56:00Z",
+  "checkedAt": "2026-12-06T02:25:20Z",
   "documents": {
     "FAQ_SIR2026.pdf": {
       "status": "ok",
@@ -8,12 +8,12 @@
     },
     "Final-ER-FAQ.pdf": {
       "status": "ok",
-      "lastChecked": "2026-12-05T02:55:56Z",
+      "lastChecked": "2026-12-06T02:25:15Z",
       "checkedFrom": "ci"
     },
     "Citizens_Charter.pdf": {
       "status": "ok",
-      "lastChecked": "2026-12-05T02:56:00Z",
+      "lastChecked": "2026-12-06T02:25:20Z",
       "checkedFrom": "ci"
     }
   }
